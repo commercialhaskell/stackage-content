@@ -439,6 +439,11 @@ ghc:
             content-length: 268468872
             sha1: 9786cc9fa496253b1a4b6803350e5887acdb5dee
             sha256: d969bde477ffec8b1699d7a41c9b6e1b918e4796e197f4114a39466b24285c10
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-i386-deb10-linux.tar.xz"
+            content-length: 268650248
+            sha1: 4c3bc4afd0609515366c2ddb9af95c616a68a639
+            sha256: 7ba1f6024ee4f24ef8345b72c67b643c5ea631c05b21b2417cad082cb251dcf3
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-i386-deb10-linux.tar.xz"
             content-length: 272558232
@@ -995,6 +1000,11 @@ ghc:
             content-length: 282300548
             sha1: 476c23260628571cdd46b907b742c7b090f2726a
             sha256: 930e2d6962ff65cba93d3bd0c0ed9d152448c8e7f6f45615f2eda9b01a96d1d5
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-x86_64-deb9-linux.tar.xz"
+            content-length: 282244132
+            sha1: b3ff04558525dbd02af50d9c82cad347c4630bd2
+            sha256: 1682651163f128b65e93bb3ce13332f67d76c2efd3452c5d8ad0dd43cdadec2e
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-x86_64-deb9-linux.tar.xz"
             content-length: 285419716
@@ -1288,6 +1298,11 @@ ghc:
             content-length: 298481704
             sha1: ca9bd69f9479975fe95c819ff6ed4ceb0be3cc1e
             sha256: 45fc0d83d8ba54f46e067306df7225772937c7dbacbf3896a71bc4171efd7b2a
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-x86_64-alpine3_12-linux.tar.xz"
+            content-length: 302167136
+            sha1: 35922423a3fe770df703e4c8b391fce949b88fa3
+            sha256: f9c402775cb45fe00d980f1fc0a7f78245bd28f075d5ea73142b835b62b0f6ce
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-x86_64-alpine3_22-linux.tar.xz"
             content-length: 300125560
@@ -1776,6 +1791,11 @@ ghc:
             content-length: 303125012
             sha1: f761ed0a680aab7a20887722c459aa954e673751
             sha256: 5a9db2cb2f223081161d00f890738ee0b44a690afd5116b560fc723c028ffe58
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-x86_64-fedora33-linux.tar.xz"
+            content-length: 305247212
+            sha1: fb670ed5174d05a55d73ba7a51facbc104740c6d
+            sha256: a6ceaa96ae2bfd071ec8a4bf38792dd0ac42d7398e8502bdb5dda622235530c1
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-x86_64-fedora33-linux.tar.xz"
             content-length: 309441056
@@ -2134,6 +2154,11 @@ ghc:
             content-length: 305668716
             sha1: 5ffc773a77e5e5c7897afa61468488b256316ddf
             sha256: 414357ae54a4b978b773f8408ede2ea7fe95dd5ecc9259580860c1446e0ddf31
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-x86_64-rocky8-linux.tar.xz"
+            content-length: 305817100
+            sha1: 533be6c73d2820aaccdfa0e7e2322e255b4dbe40
+            sha256: dbd9e5b05eba226b8ddba303c127d9cfc726bfb89a21d41fdbb55a10e4d969ba
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-x86_64-rocky8-linux.tar.xz"
             content-length: 309731456
@@ -2698,6 +2723,11 @@ ghc:
             content-length: 496057821
             sha1: a819b384833054be6c5c39e5a0f9099dd5a7e3c0
             sha256: f2351a73631f096ad2c3ff92f976727284ebc79461903530f7abdd54d514e794
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-x86_64-apple-darwin.tar.bz2"
+            content-length: 305817100
+            sha1: ca20f3ac3e29bde2862cb1e97b4a0fc7d7de5529
+            sha256: 11fb2b4ab64ada0e7d81bf1996e53cb8be35f10a503b4a7efd3df34c80fa284c
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-x86_64-apple-darwin.tar.bz2"
             content-length: 492101853
@@ -2917,6 +2947,11 @@ ghc:
             content-length: 496807069
             sha1: 3fade8491d766d38404c231ee338f88f29ea3a71
             sha256: af41b23c9344f5ca3005572b6565feafb0180bc5103d75d57ed9e1e9b4000d58
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-aarch64-apple-darwin.tar.bz2"
+            content-length: 499433396
+            sha1: 1fec99993835fa5d62ec4397ff603639be5bf728
+            sha256: 67e8bca2257a5da9887e3c9b46984c10b1807c8efb363dde86f4553caac4e309
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-aarch64-apple-darwin.tar.bz2"
             content-length: 495735675
@@ -3194,6 +3229,11 @@ ghc:
             content-length: 376690712
             sha1: d2b8d151892627640e10206af81a20d2fc6790aa
             sha256: 4b9a68c7065292f405584207ced8c93dfa72438313cbab3e262bb142aedd0eda
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-x86_64-unknown-mingw32-int_native.tar.xz"
+            content-length: 376418072
+            sha1: 72b0539c8613ac7d23aefddc351e69ac4e1603b2
+            sha256: a3c46beb3102c026897e4c0aa11c192523db17204cf734d6a381b7110c0e2a6e
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-x86_64-unknown-mingw32-int_native.tar.xz"
             content-length: 453825528
@@ -3336,6 +3376,11 @@ ghc:
             content-length: 376690712
             sha1: d2b8d151892627640e10206af81a20d2fc6790aa
             sha256: 4b9a68c7065292f405584207ced8c93dfa72438313cbab3e262bb142aedd0eda
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-x86_64-unknown-mingw32-int_native.tar.xz"
+            content-length: 376418072
+            sha1: 72b0539c8613ac7d23aefddc351e69ac4e1603b2
+            sha256: a3c46beb3102c026897e4c0aa11c192523db17204cf734d6a381b7110c0e2a6e
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-x86_64-unknown-mingw32-int_native.tar.xz"
             content-length: 453825528
@@ -3800,6 +3845,11 @@ ghc:
             content-length: 374134920
             sha1: 5966ffa4e331d18ecd8d5b67d6cbe722d31374ad
             sha256: d09e35ec9ed15685ede053a8589cb3d995dcbab3679edb439891591e9e91d672
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-x86_64-unknown-mingw32.tar.xz"
+            content-length: 374143600
+            sha1: 1e4610eb917cbdb52b6e383ebaf7d25d25717a6e
+            sha256: 3ea2c9f3769607735088da01befb4ecc6e8da2663364dc0fbf6a7890ce5cd4ea
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-x86_64-unknown-mingw32.tar.xz"
             content-length: 452323772
@@ -4335,6 +4385,10 @@ ghc:
 #           url: "https://downloads.haskell.org/ghcup/unofficial-bindists/ghc/9.12.4/ghc-9.12.4-r2-x86_64-portbld-freebsd.tar.xz"
 #           content-length:
 #           sha256:
+        9.12.5:
+            url: "https://downloads.haskell.org/ghcup/unofficial-bindists/ghc/9.12.5/ghc-9.12.5-x86_64-portbld-freebsd.tar.xz"
+            content-length: 181209520
+            sha256: 025305a1989048a20ef0201ee24dc5976d51d9dcc3028d1283dd7375b7f7609e
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-x86_64-unknown-freebsd14.tar.xz"
             content-length: 272174728
@@ -4847,6 +4901,11 @@ ghc:
             content-length: 291349864
             sha1: 2e68d6715ed130f309f985cd16052f8986fa66c9
             sha256: e0e2b536e56f08ee9b6eb9c2c4fe43f8d289257afb786ea8f5538c5c7b252f2f
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-aarch64-deb10-linux.tar.xz"
+            content-length: 291967352
+            sha1: 6be0a016f01992b2d1564ee9f008e9e20b39b39a
+            sha256: b1fe8fea69a3d19781bfc977bd6ad775792bc98c294b88f1a6cc5066d7ad38a5
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-aarch64-deb10-linux.tar.xz"
             content-length: 295094964
@@ -5077,6 +5136,11 @@ ghc:
             content-length: 291349864
             sha1: 2e68d6715ed130f309f985cd16052f8986fa66c9
             sha256: e0e2b536e56f08ee9b6eb9c2c4fe43f8d289257afb786ea8f5538c5c7b252f2f
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-aarch64-deb10-linux.tar.xz"
+            content-length: 291967352
+            sha1: 6be0a016f01992b2d1564ee9f008e9e20b39b39a
+            sha256: b1fe8fea69a3d19781bfc977bd6ad775792bc98c294b88f1a6cc5066d7ad38a5
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-aarch64-deb10-linux.tar.xz"
             content-length: 295094964
@@ -5295,6 +5359,11 @@ ghc:
             content-length: 291349864
             sha1: 2e68d6715ed130f309f985cd16052f8986fa66c9
             sha256: e0e2b536e56f08ee9b6eb9c2c4fe43f8d289257afb786ea8f5538c5c7b252f2f
+        9.12.5:
+            url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-aarch64-deb10-linux.tar.xz"
+            content-length: 291967352
+            sha1: 6be0a016f01992b2d1564ee9f008e9e20b39b39a
+            sha256: b1fe8fea69a3d19781bfc977bd6ad775792bc98c294b88f1a6cc5066d7ad38a5
         9.14.1:
             url: "https://downloads.haskell.org/ghc/9.14.1/ghc-9.14.1-aarch64-deb10-linux.tar.xz"
             content-length: 295094964
