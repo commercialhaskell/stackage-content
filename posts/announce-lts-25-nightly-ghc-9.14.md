@@ -44,7 +44,7 @@ We also have some
 [tracking issues](https://github.com/commercialhaskell/stackage/issues?q=is%3Aissue+is%3Aopen+label%3Aghc-9.14)
 still open related to 9.14 core boot libraries.
 
-This github [comment](https://github.com/commercialhaskell/stackage/pull/8219#issuecomment-7799065042) also identifies the primary blocking packages at this time.
+This github [issue](https://github.com/commercialhaskell/stackage/issues/8245) also identifies the primary blocking packages at this time.
 Thank you to all those who have already done work updating their packages for ghc-9.14.
 
 Adding or enabling your package to Nightly is just a simple
