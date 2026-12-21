@@ -2725,7 +2725,7 @@ ghc:
             sha256: f2351a73631f096ad2c3ff92f976727284ebc79461903530f7abdd54d514e794
         9.12.5:
             url: "https://downloads.haskell.org/ghc/9.12.5/ghc-9.12.5-x86_64-apple-darwin.tar.bz2"
-            content-length: 305817100
+            content-length: 495350654
             sha1: ca20f3ac3e29bde2862cb1e97b4a0fc7d7de5529
             sha256: 11fb2b4ab64ada0e7d81bf1996e53cb8be35f10a503b4a7efd3df34c80fa284c
         9.14.1:
